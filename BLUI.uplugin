@@ -1,8 +1,9 @@
 {
 	"FileVersion": 3,
 	"FriendlyName": "BLUI",
-	"Version": 3,
-	"VersionName": "5.1.0",
+	"Version": 4,
+	"VersionName": "5.2.0",
+	"EngineVersion": "5.9.0",
 	"Description": "Chromium Embedded Framework (CEF) powered HTML UI and HUD for Unreal Engine",
 	"Category": "UI",
 	"CreatedBy": "Aaron M. Shea, Getnamo, & Contributors",
